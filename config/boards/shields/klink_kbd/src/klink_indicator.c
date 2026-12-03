@@ -282,7 +282,7 @@ void led_process_thread(void) {
         } else {
             //更新lock指示灯
             if (indicator_state.keylock & NUMLOCK_BIT) {
-                if (zmk_usb_is_powered()) set_indicator_color(0b101);
+                if (zmk_usb_is_powered()) set_indicator_color(0);
             } else {
                 set_indicator_color(0);
             }
